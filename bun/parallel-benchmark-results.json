@@ -1,0 +1,9 @@
+{
+  "runtime": "Bun",
+  "totalTime": 12722.061462,
+  "averageTime": 2805.9772994,
+  "iterations": 100,
+  "imagesCombination": "Angel wings v1.png + fire.png",
+  "processingType": "parallel",
+  "concurrency": 30
+}

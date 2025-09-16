@@ -1,0 +1,27 @@
+{
+  "name": "bun",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun run src/index.ts",
+    "benchmark": "bun run benchmark.ts",
+    "benchmark:100": "bun run benchmark.ts 100",
+    "parallel": "bun run parallel-benchmark.ts",
+    "parallel:10": "bun run parallel-benchmark.ts 100 10 parallel",
+    "parallel:20": "bun run parallel-benchmark.ts 100 20 parallel",
+    "parallel:30": "bun run parallel-benchmark.ts 100 30 parallel",
+    "compare": "bun run parallel-benchmark.ts 100 10 both"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^24.5.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "sharp": "^0.34.3"
+  }
+}

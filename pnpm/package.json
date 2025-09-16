@@ -1,0 +1,33 @@
+{
+  "name": "pnpm-image-combiner",
+  "version": "1.0.0",
+  "description": "Image combining tool using Sharp",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "benchmark": "ts-node src/benchmark.ts",
+    "benchmark:100": "ts-node src/benchmark.ts 100",
+    "parallel": "ts-node src/parallel-benchmark.ts",
+    "parallel:10": "ts-node src/parallel-benchmark.ts 100 10 parallel",
+    "compare": "ts-node src/parallel-benchmark.ts 100 10 both",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "image",
+    "sharp",
+    "combine"
+  ],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.1",
+  "dependencies": {
+    "sharp": "^0.34.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}

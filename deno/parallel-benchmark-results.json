@@ -1,0 +1,9 @@
+{
+  "runtime": "Deno",
+  "totalTime": 24721.204340999997,
+  "averageTime": 1786.525855809999,
+  "iterations": 100,
+  "imagesCombination": "Angel wings v1.png + fire.png",
+  "processingType": "parallel",
+  "concurrency": 10
+}

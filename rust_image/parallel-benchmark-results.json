@@ -1,0 +1,9 @@
+{
+  "runtime": "Rust",
+  "total_time": 7751.840792,
+  "average_time": 1020.5528136700002,
+  "iterations": 100,
+  "images_combination": "Angel wings v1.png + fire.png",
+  "processing_type": "parallel",
+  "concurrency": 25
+}
